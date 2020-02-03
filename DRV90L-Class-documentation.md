@@ -1,4 +1,3 @@
-```
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
 <html><head><title>Python: module DRV90L</title>
 <meta charset="utf-8">
@@ -153,4 +152,3 @@ Arguments:<br>
 Convert&nbsp;angle&nbsp;x&nbsp;from&nbsp;degrees&nbsp;to&nbsp;radians.</tt></dd></dl>
 </td></tr></table>
 </body></html>
-```
