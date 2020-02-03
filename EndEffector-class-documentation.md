@@ -1,3 +1,4 @@
+**Use shift + scroll to scroll from left to right**
 
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
 <html><head><title>Python: module end_effector</title>
